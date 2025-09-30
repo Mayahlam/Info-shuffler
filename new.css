@@ -1,0 +1,22 @@
+#myForm{
+    margin: 40vh;
+    background-color: rgb(4, 2, 58);
+    width: 40%;
+    height: 50%;
+    padding: 30px;
+    color: #fff;
+    border-radius: 10px;
+}
+
+#myForm button{
+    background-color: aquamarine;
+    padding: 8px;
+    border-radius: 0px 8px 8px 0px;
+
+}
+
+#myForm input{
+    padding: 8px;
+    border-radius: 8px 0px 0px 8px;
+}
+
